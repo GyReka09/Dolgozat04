@@ -44,7 +44,7 @@ class WordController extends Controller
      */
     public function filter($id)
     {
-        return Word::where('category_id', $id) => get();
+        return Word::where('category_id', $id) -> get();
     }
 
     /**
